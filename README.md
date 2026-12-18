@@ -24,10 +24,13 @@ My ongoing undergraduate thesis explores seismic time-series analysis, combining
 ![ObsPy](https://img.shields.io/badge/ObsPy-147D92?style=for-the-badge&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-24668C?style=for-the-badge&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-346A9C?style=for-the-badge&logoColor=white)
+![SHAP](https://img.shields.io/badge/SHAP-7139A8?style=for-the-badge&logoColor=white)
 
 **Machine learning & signal processing**
 
-Time-series analysis · Feature engineering · Signal filtering · FFT & spectral analysis · Clustering (K-means, K-medians, Ward) · PCA · Model evaluation (Silhouette, ARI, Davies–Bouldin) · Outlier analysis
+Supervised classification · Cross-validation · Hyperparameter tuning · SHAP · Time-series analysis · Feature engineering · Signal filtering · FFT & spectral analysis · Clustering (K-means, K-medians, Ward) · PCA · Model evaluation (Silhouette, ARI, Davies–Bouldin) · Outlier analysis
 
 **Programming, web & databases**
 
@@ -67,6 +70,7 @@ Wearable-sensor data preprocessing and filtering; research experience with real-
 | Project | Focus |
 | --- | --- |
 | [**Earthquake Time-Series Analysis**](https://github.com/dorsaDD/earthquake.anlysis) · *Undergraduate Thesis — In Progress* | P-arrival-aligned seismic analysis, spectral features, K-means, K-medians, Ward, scaler sensitivity and weak-wave/noise analysis. |
+| [**Binary Classification & Explainable ML**](https://github.com/dorsaDD/Machine-Learning-) · *Machine Learning Coursework (2025)* | Tabular classification with nine models, feature engineering, GridSearchCV, SHAP and error analysis. |
 | [**Wearable Embedded Systems Prototype**](https://github.com/dorsaDD/nrf) | Early-stage nRF52840/Zephyr prototype with BLE advertising and simulated periodic sensing. |
 | [**GymFlow**](https://github.com/dorsaDD/gymflow) | Flask-based gym management application with role-based access, class booking and database-backed workflows. |
 | [**Java Chess**](https://github.com/dorsaDD/oop-game-chess) | Object-oriented software design through a Java chess coursework project. |
