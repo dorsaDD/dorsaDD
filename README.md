@@ -43,8 +43,10 @@ Wearable-sensor data preprocessing and filtering; research experience with real-
 | Project | Focus |
 | --- | --- |
 | [**Earthquake Time-Series Analysis**](https://github.com/dorsaDD/earthquake.anlysis) · *Undergraduate Thesis — In Progress* | Seismic signal preprocessing, spectral features, K-means, DBSCAN, hierarchical clustering, PCA and DTW. |
+| [**Wearable Embedded Systems Prototype**](https://github.com/dorsaDD/nrf) | Early-stage nRF52840/Zephyr prototype with BLE advertising and simulated periodic sensing. |
 | [**GymFlow**](https://github.com/dorsaDD/gymflow) | Flask-based gym management application with role-based access, class booking and database-backed workflows. |
 | [**Java Chess**](https://github.com/dorsaDD/oop-game-chess) | Object-oriented software design through a Java chess coursework project. |
+| [**Travel Booking Application**](https://github.com/dorsaDD/travel-project) | PHP/MySQL coursework project with Docker-based development configuration. |
 
 ---
 
