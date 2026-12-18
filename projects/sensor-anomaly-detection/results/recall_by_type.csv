@@ -1,0 +1,9 @@
+model,anomaly,recall
+Robust feature baseline,spike,1.000000
+Robust feature baseline,level_shift,0.960000
+Robust feature baseline,noise_burst,1.000000
+Robust feature baseline,flatline,0.320000
+Isolation Forest,spike,0.960000
+Isolation Forest,level_shift,0.960000
+Isolation Forest,noise_burst,1.000000
+Isolation Forest,flatline,0.160000

@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "sampling_rate_hz": 32.0,
+  "samples_per_window": 128,
+  "training_normal": 600,
+  "calibration_normal": 300,
+  "test_normal": 400,
+  "test_anomalous": 100,
+  "calibration_quantile": 0.98,
+  "data": "synthetic",
+  "features": [
+    "mean",
+    "std",
+    "rms",
+    "peak",
+    "max_step",
+    "centroid_hz",
+    "dominant_hz",
+    "lag1"
+  ]
+}
