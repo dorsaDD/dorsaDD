@@ -4,7 +4,7 @@
 
 I'm a Computer Science and Data Analysis undergraduate at the University of Messina, Italy. My interests lie at the intersection of machine learning, data analysis and real-world sensor data.
 
-My undergraduate thesis explores seismic time-series analysis, combining signal preprocessing, frequency-domain feature extraction and unsupervised learning to investigate patterns in earthquake waveforms. I also have research experience with wearable-sensor data preprocessing and filtering.
+My ongoing undergraduate thesis explores seismic time-series analysis, combining signal preprocessing, frequency-domain feature extraction and unsupervised learning. I also contribute to the NISC Wearable research project, with experience in wearable-sensor data preprocessing and filtering.
 
 ### Research interests
 
@@ -32,11 +32,17 @@ My undergraduate thesis explores seismic time-series analysis, combining signal 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
 
+### Research experience
+
+**NISC Wearable — Research Project Contributor** · [NISC Lab, University of Messina](https://github.com/NISC-lab-unime)
+
+Wearable-sensor data preprocessing and filtering; research experience with real-world sensor time series. The organization repository may require access permissions.
+
 ### Selected projects
 
 | Project | Focus |
 | --- | --- |
-| [**Earthquake Time-Series Analysis**](https://github.com/dorsaDD/earthquake.anlysis) | Seismic signal preprocessing, spectral features, K-means, DBSCAN, hierarchical clustering, PCA and DTW. Undergraduate thesis work. |
+| [**Earthquake Time-Series Analysis**](https://github.com/dorsaDD/earthquake.anlysis) · *Undergraduate Thesis — In Progress* | Seismic signal preprocessing, spectral features, K-means, DBSCAN, hierarchical clustering, PCA and DTW. |
 | [**GymFlow**](https://github.com/dorsaDD/gymflow) | Flask-based gym management application with role-based access, class booking and database-backed workflows. |
 | [**Java Chess**](https://github.com/dorsaDD/oop-game-chess) | Object-oriented software design through a Java chess coursework project. |
 
