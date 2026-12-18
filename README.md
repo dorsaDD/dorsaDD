@@ -1,16 +1,45 @@
-## Hi there 👋
+# Dorsa Dastyafteh
 
-<!--
-**dorsaDD/dorsaDD** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science & Data Analysis | Machine Learning · Time Series · Signal Processing**
 
-Here are some ideas to get you started:
+I'm a Computer Science and Data Analysis undergraduate at the University of Messina, Italy. My interests lie at the intersection of machine learning, data analysis and real-world sensor data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My undergraduate thesis explores seismic time-series analysis, combining signal preprocessing, frequency-domain feature extraction and unsupervised learning to investigate patterns in earthquake waveforms. I also have research experience with wearable-sensor data preprocessing and filtering.
+
+### Research interests
+
+- Machine learning and unsupervised learning
+- Time-series analysis and signal processing
+- Data quality, feature extraction and anomaly detection
+
+### Technical skills
+
+**Data science & scientific computing**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-316192?style=for-the-badge&logo=scipy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-E58C23?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-24668C?style=for-the-badge&logo=python&logoColor=white)
+
+**Software development**
+
+![Java](https://img.shields.io/badge/Java-B45309?style=for-the-badge&logo=openjdk&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-30373D?style=for-the-badge&logo=flask&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-1671A3?style=for-the-badge&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
+
+### Selected projects
+
+| Project | Focus |
+| --- | --- |
+| [**Earthquake Time-Series Analysis**](https://github.com/dorsaDD/earthquake.anlysis) | Seismic signal preprocessing, spectral features, K-means, DBSCAN, hierarchical clustering, PCA and DTW. Undergraduate thesis work. |
+| [**GymFlow**](https://github.com/dorsaDD/gymflow) | Flask-based gym management application with role-based access, class booking and database-backed workflows. |
+| [**Java Chess**](https://github.com/dorsaDD/oop-game-chess) | Object-oriented software design through a Java chess coursework project. |
+
+---
+
+Currently exploring research opportunities in machine learning and data science.
