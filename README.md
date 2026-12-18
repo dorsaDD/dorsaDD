@@ -67,13 +67,20 @@ Wearable-sensor data preprocessing and filtering; research experience with real-
 | Project | Focus |
 | --- | --- |
 | [**Earthquake Time-Series Analysis**](https://github.com/dorsaDD/earthquake.anlysis) · *Undergraduate Thesis — In Progress* | P-arrival-aligned seismic analysis, spectral features, K-means, K-medians, Ward, scaler sensitivity and weak-wave/noise analysis. |
-| [**Sensor Time-Series Anomaly Detection**](https://github.com/dorsaDD/dorsaDD/tree/main/projects/sensor-anomaly-detection) · *AI-assisted learning project* | Reproducible synthetic sensor benchmark comparing robust statistics and Isolation Forest with held-out evaluation, visualizations and unit tests. |
-| [**Human Activity Recognition**](https://github.com/dorsaDD/dorsaDD/tree/main/projects/human-activity-recognition) · *AI-assisted learning project* | Real UCI inertial sensor data, subject-disjoint classifier evaluation and confusion matrices. |
-| [**Wearable Sensor Data Cleaning & Imputation**](https://github.com/dorsaDD/dorsaDD/tree/main/projects/sensor-data-imputation) · *AI-assisted learning project* | Real accelerometer windows with injected missingness; compare reconstruction methods using MAE and RMSE. |
 | [**Wearable Embedded Systems Prototype**](https://github.com/dorsaDD/nrf) | Early-stage nRF52840/Zephyr prototype with BLE advertising and simulated periodic sensing. |
 | [**GymFlow**](https://github.com/dorsaDD/gymflow) | Flask-based gym management application with role-based access, class booking and database-backed workflows. |
 | [**Java Chess**](https://github.com/dorsaDD/oop-game-chess) | Object-oriented software design through a Java chess coursework project. |
 | [**Travel Booking Application**](https://github.com/dorsaDD/travel-project) | PHP/MySQL coursework project with Docker-based development configuration. |
+
+### Additional learning projects
+
+AI-assisted, reproducible exercises in sensor data analysis and machine learning.
+
+| Project | Focus |
+| --- | --- |
+| [**Sensor Time-Series Anomaly Detection**](https://github.com/dorsaDD/dorsaDD/tree/main/projects/sensor-anomaly-detection) | Reproducible synthetic sensor benchmark comparing robust statistics and Isolation Forest with held-out evaluation, visualizations and unit tests. |
+| [**Human Activity Recognition**](https://github.com/dorsaDD/dorsaDD/tree/main/projects/human-activity-recognition) | Real UCI inertial sensor data, subject-disjoint classifier evaluation and confusion matrices. |
+| [**Wearable Sensor Data Cleaning & Imputation**](https://github.com/dorsaDD/dorsaDD/tree/main/projects/sensor-data-imputation) | Real accelerometer windows with injected missingness; compare reconstruction methods using MAE and RMSE. |
 
 ---
 
