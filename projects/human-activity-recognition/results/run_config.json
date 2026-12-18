@@ -1,0 +1,9 @@
+{
+  "train_windows": 7352,
+  "test_windows": 2947,
+  "train_subjects": 21,
+  "test_subjects": 9,
+  "features": 54,
+  "seed": 42,
+  "sample_rate_hz": 50
+}

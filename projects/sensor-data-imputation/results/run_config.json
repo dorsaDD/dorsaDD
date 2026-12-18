@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "test_windows": 2947,
+  "subjects": 9,
+  "channels": 3,
+  "missing_fraction_approx": 0.2,
+  "sample_rate_hz": 50
+}

@@ -1,0 +1,3 @@
+model,accuracy,macro_f1
+Scaled logistic regression,0.870037,0.872046
+Random forest,0.897862,0.898300

@@ -1,0 +1,7 @@
+pattern,method,mae,rmse,masked_values
+random,median,0.071764,0.141316,229866
+random,forward_fill,0.037911,0.081060,229866
+random,linear,0.019108,0.041408,229866
+burst,median,0.073950,0.143133,229866
+burst,forward_fill,0.102205,0.196944,229866
+burst,linear,0.090386,0.179825,229866

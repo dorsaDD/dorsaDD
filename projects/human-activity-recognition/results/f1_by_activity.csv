@@ -1,0 +1,13 @@
+model,activity,f1
+Scaled logistic regression,Walking,0.949612
+Scaled logistic regression,Upstairs,0.927948
+Scaled logistic regression,Downstairs,0.937198
+Scaled logistic regression,Sitting,0.734475
+Scaled logistic regression,Standing,0.823427
+Scaled logistic regression,Lying,0.859615
+Random forest,Walking,0.953695
+Random forest,Upstairs,0.949367
+Random forest,Downstairs,0.907522
+Random forest,Sitting,0.814973
+Random forest,Standing,0.865198
+Random forest,Lying,0.899048
