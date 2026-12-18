@@ -21,16 +21,40 @@ My ongoing undergraduate thesis explores seismic time-series analysis, combining
 ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-316192?style=for-the-badge&logo=scipy&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-E58C23?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![ObsPy](https://img.shields.io/badge/ObsPy-147D92?style=for-the-badge&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-24668C?style=for-the-badge&logo=python&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-24668C?style=for-the-badge&logoColor=white)
 
-**Software development**
+**Machine learning & signal processing**
+
+Time-series analysis · Feature engineering · Signal filtering · FFT & spectral analysis · Clustering (K-means, K-medians, Ward) · PCA · Model evaluation (Silhouette, ARI, Davies–Bouldin) · Outlier analysis
+
+**Programming, web & databases**
 
 ![Java](https://img.shields.io/badge/Java-B45309?style=for-the-badge&logo=openjdk&logoColor=white)
+![Java Swing](https://img.shields.io/badge/Java%20Swing-865B24?style=for-the-badge&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-30373D?style=for-the-badge&logo=flask&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-36618A?style=for-the-badge&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-1671A3?style=for-the-badge&logo=sqlite&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-D4A017?style=for-the-badge&logo=javascript&logoColor=white)
+
+**Development tools**
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+**Embedded systems — project exposure**
+
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![Zephyr RTOS](https://img.shields.io/badge/Zephyr%20RTOS-7159C1?style=for-the-badge&logo=zephyr&logoColor=white)
+![nRF52840](https://img.shields.io/badge/nRF52840-1671A3?style=for-the-badge&logoColor=white)
+![BLE](https://img.shields.io/badge/BLE-2456A6?style=for-the-badge&logo=bluetooth&logoColor=white)
 
 ### Research experience
 
@@ -42,7 +66,7 @@ Wearable-sensor data preprocessing and filtering; research experience with real-
 
 | Project | Focus |
 | --- | --- |
-| [**Earthquake Time-Series Analysis**](https://github.com/dorsaDD/earthquake.anlysis) · *Undergraduate Thesis — In Progress* | Seismic signal preprocessing, spectral features, K-means, DBSCAN, hierarchical clustering, PCA and DTW. |
+| [**Earthquake Time-Series Analysis**](https://github.com/dorsaDD/earthquake.anlysis) · *Undergraduate Thesis — In Progress* | P-arrival-aligned seismic analysis, spectral features, K-means, K-medians, Ward, scaler sensitivity and weak-wave/noise analysis. |
 | [**Sensor Time-Series Anomaly Detection**](https://github.com/dorsaDD/dorsaDD/tree/main/projects/sensor-anomaly-detection) · *AI-assisted learning project* | Reproducible synthetic sensor benchmark comparing robust statistics and Isolation Forest with held-out evaluation, visualizations and unit tests. |
 | [**Human Activity Recognition**](https://github.com/dorsaDD/dorsaDD/tree/main/projects/human-activity-recognition) · *AI-assisted learning project* | Real UCI inertial sensor data, subject-disjoint classifier evaluation and confusion matrices. |
 | [**Wearable Sensor Data Cleaning & Imputation**](https://github.com/dorsaDD/dorsaDD/tree/main/projects/sensor-data-imputation) · *AI-assisted learning project* | Real accelerometer windows with injected missingness; compare reconstruction methods using MAE and RMSE. |
