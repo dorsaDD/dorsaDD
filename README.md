@@ -75,6 +75,7 @@ Wearable-sensor data preprocessing and filtering; research experience with real-
 | [**GymFlow**](https://github.com/dorsaDD/gymflow) | Flask-based gym management application with role-based access, class booking and database-backed workflows. |
 | [**Java Chess**](https://github.com/dorsaDD/oop-game-chess) | Object-oriented software design through a Java chess coursework project. |
 | [**Travel Booking Application**](https://github.com/dorsaDD/travel-project) | PHP/MySQL coursework project with Docker-based development configuration. |
+| [**Robust RL Benchmark**](https://github.com/dorsaDD/robust-rl-benchmark) | Compared Q-learning, PPO and DQN across nine levels of movement noise in GridWorld and investigated why DQN struggled to reach the goal. |
 
 ### Additional learning projects
 
